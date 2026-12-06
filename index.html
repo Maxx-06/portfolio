@@ -1,49 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ujjwal Bharadwaj | Backend Developer</title>
-  <meta name="description" content="MCA graduate and aspiring backend developer exploring data engineering.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ujjwal Bharadwaj | Backend Developer</title>
+    <meta
+      name="description"
+      content="MCA graduate and aspiring backend developer exploring data engineering."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top">Ujjwal Bharadwaj</a>
+      <nav aria-label="Main">
+        <a href="#learning">Learning</a>
+        <a href="#tools">Tools</a>
+        <a href="#interests">Interests</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
 
-  <header class="site-header">
-    <a class="brand" href="#top">Ujjwal Bharadwaj</a>
-    <nav aria-label="Main">
-      <a href="#learning">Learning</a>
-      <a href="#tools">Tools</a>
-      <a href="#interests">Interests</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main id="top">
-
-    <!-- Hero -->
-    <section class="hero">
-      <div class="hero-text">
-        <h1>Hi, I'm Ujjwal 👋</h1>
-        <p class="role">MCA Graduate | Aspiring Backend Developer | Exploring Data Engineering</p>
-        <p>
-          I'm a developer interested in building backend applications, working with
-          databases, and understanding how data moves through systems. Right now I'm
-          strengthening my backend skills while learning the fundamentals of data engineering.
-        </p>
-        <div class="actions">
-          <a class="btn primary" href="https://github.com/Maxx-06" target="_blank" rel="noopener">View my GitHub</a>
-          <a class="btn" href="#contact">Get in touch</a>
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Hi, I'm Ujjwal 👋</h1>
+          <p class="role">
+            MCA Graduate | Aspiring Backend Developer | Exploring Data
+            Engineering
+          </p>
+          <p>
+            I'm a developer interested in building backend applications, working
+            with databases, and understanding how data moves through systems.
+            Right now I'm strengthening my backend skills while learning the
+            fundamentals of data engineering.
+          </p>
+          <div class="actions">
+            <a
+              class="btn primary"
+              href="https://github.com/Maxx-06"
+              target="_blank"
+              rel="noopener"
+              >View my GitHub</a
+            >
+            <a class="btn" href="#contact">Get in touch</a>
+          </div>
         </div>
-      </div>
 
-      <!-- The intro, written as an API response -->
-      <figure class="response" aria-label="Short summary of Ujjwal as an API response">
-        <figcaption><span class="method">GET</span> /ujjwal <span class="status">200 OK</span></figcaption>
-        <pre><code><span class="line" style="--i:0">{</span>
+        <!-- The intro, written as an API response -->
+        <figure
+          class="response"
+          aria-label="Short summary of Ujjwal as an API response"
+        >
+          <figcaption>
+            <span class="method">GET</span> /ujjwal
+            <span class="status">200 OK</span>
+          </figcaption>
+          <pre><code><span class="line" style="--i:0">{</span>
 <span class="line" style="--i:1">  <span class="k">"name"</span>: <span class="s">"Ujjwal"</span>,</span>
 <span class="line" style="--i:2">  <span class="k">"education"</span>: <span class="s">"MCA Graduate"</span>,</span>
 <span class="line" style="--i:3">  <span class="k">"role"</span>: <span class="s">"Aspiring Backend Developer"</span>,</span>
@@ -51,78 +71,89 @@
 <span class="line" style="--i:5">  <span class="k">"learning"</span>: [<span class="s">"Node.js"</span>, <span class="s">"PostgreSQL"</span>, <span class="s">"Spark"</span>],</span>
 <span class="line" style="--i:6">  <span class="k">"currently"</span>: <span class="s">"building backend skills"</span></span>
 <span class="line" style="--i:7">}</span></code></pre>
-      </figure>
-    </section>
+        </figure>
+      </section>
 
-    <!-- Currently learning -->
-    <section id="learning" class="block">
-      <h2>Currently learning</h2>
-      <dl class="learning">
-        <div>
-          <dt>Backend development</dt>
-          <dd>Node.js, Express.js, REST APIs, WebSockets</dd>
-        </div>
-        <div>
-          <dt>Databases</dt>
-          <dd>PostgreSQL, MongoDB, SQL</dd>
-        </div>
-        <div>
-          <dt>Data engineering</dt>
-          <dd>Python, SQL, Apache Spark, data pipelines</dd>
-        </div>
-        <div>
-          <dt>Computer science</dt>
-          <dd>Java, Data Structures &amp; Algorithms, DBMS</dd>
-        </div>
-      </dl>
-    </section>
+      <!-- Currently learning -->
+      <section id="learning" class="block">
+        <h2>Currently learning</h2>
+        <dl class="learning">
+          <div>
+            <dt>Backend development</dt>
+            <dd>Node.js, Express.js, REST APIs, WebSockets</dd>
+          </div>
+          <div>
+            <dt>Databases</dt>
+            <dd>PostgreSQL, MongoDB, SQL</dd>
+          </div>
+          <div>
+            <dt>Data engineering</dt>
+            <dd>Python, SQL, Apache Spark, data pipelines</dd>
+          </div>
+          <div>
+            <dt>Computer science</dt>
+            <dd>Java, Data Structures &amp; Algorithms, DBMS</dd>
+          </div>
+        </dl>
+      </section>
 
-    <!-- Tools -->
-    <section id="tools" class="block">
-      <h2>Technologies &amp; tools</h2>
-      <ul class="tags">
-        <li>Java</li>
-        <li>Python</li>
-        <li>Node.js</li>
-        <li>Express.js</li>
-        <li>PostgreSQL</li>
-        <li>MongoDB</li>
-        <li>SQL</li>
-        <li>Apache Spark</li>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Git &amp; GitHub</li>
-      </ul>
-    </section>
+      <!-- Tools -->
+      <section id="tools" class="block">
+        <h2>Technologies &amp; tools</h2>
+        <ul class="tags">
+          <li>Java</li>
+          <li>Python</li>
+          <li>Node.js</li>
+          <li>Express.js</li>
+          <li>PostgreSQL</li>
+          <li>MongoDB</li>
+          <li>SQL</li>
+          <li>Apache Spark</li>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Git &amp; GitHub</li>
+        </ul>
+      </section>
 
-    <!-- Interests -->
-    <section id="interests" class="block">
-      <h2>What I'm interested in</h2>
-      <ul class="plain">
-        <li>Building scalable backend systems and REST APIs.</li>
-        <li>Understanding databases and data management.</li>
-        <li>Exploring data pipelines and distributed data processing.</li>
-        <li>Improving problem-solving through DSA.</li>
-      </ul>
-    </section>
+      <!-- Interests -->
+      <section id="interests" class="block">
+        <h2>What I'm interested in</h2>
+        <ul class="plain">
+          <li>Building scalable backend systems and REST APIs.</li>
+          <li>Understanding databases and data management.</li>
+          <li>Exploring data pipelines and distributed data processing.</li>
+          <li>Improving problem-solving through DSA.</li>
+        </ul>
+      </section>
 
-    <!-- Contact -->
-    <section id="contact" class="block">
-      <h2>Connect with me</h2>
-      <ul class="contact">
-        <li><span>GitHub</span> <a href="https://github.com/Maxx-06" target="_blank" rel="noopener">@Maxx-06</a></li>
-        <!-- Replace the # with your real LinkedIn URL -->
-        <li><span>LinkedIn</span> <a href="#" target="_blank" rel="noopener">Add your LinkedIn URL</a></li>
-        <!-- Replace with your email if you want one listed -->
-        <li><span>Email</span> <a href="mailto:your-email@example.com">your-email@example.com</a></li>
-      </ul>
-    </section>
+      <!-- Contact -->
+      <section id="contact" class="block">
+        <h2>Connect with me</h2>
+        <ul class="contact">
+          <li>
+            <span>GitHub</span>
+            <a href="https://github.com/Maxx-06" target="_blank" rel="noopener"
+              >@Maxx-06</a
+            >
+          </li>
+          <!-- Replace the # with your real LinkedIn URL -->
+          <!-- <li>
+            <span>LinkedIn</span>
+            <a href="#" target="_blank" rel="noopener">Add your LinkedIn URL</a>
+          </li> -->
+          <!-- Replace with your email if you want one listed -->
+          <li>
+            <span>Email</span>
+            <a href="mailto:ujjwalbhardwajrok.06@gmail.com"
+              >ujjwalbhardwajrok.06@gmail.com</a
+            >
+          </li>
+        </ul>
+      </section>
+    </main>
 
-  </main>
-
-  <footer class="site-footer">
-    <p>&copy; 2026 Ujjwal Bharadwaj</p>
-  </footer>
-
-</body>
+    <footer class="site-footer">
+      <p>&copy; 2026 Ujjwal Bharadwaj</p>
+    </footer>
+  </body>
 </html>
